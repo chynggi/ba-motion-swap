@@ -1,6 +1,6 @@
 {
  "repo": "kotonbu/BlueArchiveModels",
- "commit": "edf983378dd31b90343573fbd0643ce7ae0d38e1",
+ "commit": "eb41e623b35a5cd3a6adae9a3087ca32372af771",
  "models": [
   {
    "name": "Airi",
@@ -338,8 +338,8 @@
    "base": "Chiaki",
    "variant": "",
    "file": "Chiaki.glb",
-   "size": 7584632,
-   "sha": "932530e01fc8fc332730249638cf13a8be0cc00a",
+   "size": 7589268,
+   "sha": "21ab5f7cfbe8946b967ca6486a84a66536a292b4",
    "icon": 10107
   },
   {
@@ -348,7 +348,7 @@
    "variant": "Swimsuit",
    "file": "Chiaki (Swimsuit).glb",
    "size": 10072304,
-   "sha": "3f257999eedfb618b0aa29febd6aefc1020aaef0",
+   "sha": "f31d8a2bc7eae263569216001d602b591acfc6e8",
    "icon": 26016
   },
   {
@@ -1475,8 +1475,8 @@
    "base": "Kurumi",
    "variant": "",
    "file": "Kurumi.glb",
-   "size": 11947172,
-   "sha": "38b4750849005099334590d5280ca8941fafa55b",
+   "size": 11953340,
+   "sha": "5ba86cf13b934440a27650bf3bcd8cd314dee7e4",
    "icon": 10140
   },
   {
@@ -2105,8 +2105,8 @@
    "base": "Nozomi",
    "variant": "",
    "file": "Nozomi.glb",
-   "size": 6441368,
-   "sha": "bb00f8cee698bb4eb5f3eb6bfa260be25a3bcd1b",
+   "size": 6444944,
+   "sha": "1465f2ed63b88076f2f039cef70b37f6ffcb75c5",
    "icon": 10118
   },
   {
@@ -2186,8 +2186,8 @@
    "base": "Reisa",
    "variant": "",
    "file": "Reisa.glb",
-   "size": 5957396,
-   "sha": "18c27883fb8f1f51be078f0e8601fb7f1be29010",
+   "size": 5962404,
+   "sha": "155058852e0fafd37e2e3994fb21f68d2cf3abd0",
    "icon": 10068
   },
   {
@@ -2196,7 +2196,7 @@
    "variant": "Magical",
    "file": "Reisa (Magical).glb",
    "size": 13411600,
-   "sha": "a3238581e04051d84cb9f3d774e1461e069ef811",
+   "sha": "aed003b868ac809d1421d4c46acd25fe36bc938d",
    "icon": 20051,
    "extras": [
     {
@@ -2940,8 +2940,8 @@
    "base": "Yakumo",
    "variant": "",
    "file": "Yakumo.glb",
-   "size": 5051164,
-   "sha": "215b78831c1b2fd74ac4d0cee22780c1cfae08a6",
+   "size": 5054736,
+   "sha": "a3ecf358fb1852e479b3eadd0754bcc135f0d558",
    "icon": 20052
   },
   {

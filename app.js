@@ -1027,7 +1027,8 @@ function applyAlternates() {
     const { nodeName, propertyName } = THREE.PropertyBinding.parseTrackName(t.name);
     if (propertyName === "morphTargetInfluences") driven.add(nodeName);
   }
-  for (const m of alts) m.userData.altDriven = driven.has(m.name);
+  // (show/hide part tracks, rendererTracks, bind by uuid: Kisaki's Body02)
+  for (const m of alts) m.userData.altDriven = driven.has(m.name) || driven.has(m.uuid);
   updateAlternates();
 }
 // every frame: a driven alternate is drawn only while its switch is on. Collapsed (weight 1), its vertices
@@ -3948,6 +3949,46 @@ function mouthTracks(p, slot) {
   return [...p.mouths, ...(p.mouthExtras ?? [])].map(([code, mesh]) => new THREE.NumberKeyframeTrack(
     `${mesh.name}.morphTargetInfluences`, times, shown.map((c) => (c === code ? 0 : 1)), THREE.InterpolateDiscrete));
 }
+// Parts shown and hidden by the slot's AniEvt_Enable/DisableChildRenderer events (the export names the part:
+// rendererName), e.g. Chiaki's "><" face (CH0238_Face02) for her flowers on the noticeboard, Kisaki's second body.
+// A part with the models' hide morph (weight 1 = hidden) gets a morph track like the mouths; one without, a visibility
+// track. three.js may have renamed the mesh (CH0238_Face01_1 next to an empty node of that name; a mesh with several
+// materials loads as parts _1, _2…), so its parts are found by name.
+function rendererTracks(p, slot) {
+  const evs = [];
+  for (const seg of slot.segments) {
+    const ts = seg.timeScale || 1, a = seg.clipIn || 0, b = a + seg.duration * ts;
+    for (const e of slot.events ?? []) {
+      if (!e.rendererName || e.clip !== seg.clip || e.time < a - 1e-6 || e.time >= b) continue;
+      const on = e.function === "AniEvt_EnableChildRenderer" ? true : e.function === "AniEvt_DisableChildRenderer" ? false : null;
+      if (on != null) evs.push({ t: seg.start + (e.time - a) / ts, name: e.rendererName, on });
+    }
+  }
+  if (!evs.length) return [];
+  evs.sort((x, y) => x.t - y.t);
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const tracks = [];
+  for (const name of new Set(evs.map((e) => e.name))) {
+    const re = new RegExp(`^${esc(name)}(_\\d+)?$`);
+    const parts = [];
+    p.root.traverse((o) => { if (o.isMesh && !o.userData.isOutline && (re.test(o.name) || re.test(o.parent?.name ?? ""))) parts.push(o); });
+    if (!parts.length) { console.debug("[cafe] part not found:", name); continue; }
+    for (const o of parts) {
+      const morph = o.morphTargetInfluences?.length > 0;
+      // before its first event a part keeps the model's own state
+      const times = [0], vals = [morph ? o.morphTargetInfluences[0] < 0.5 : o.visible];
+      for (const e of evs) {
+        if (e.name !== name) continue;
+        if (e.t <= times[times.length - 1] + 1e-6) vals[vals.length - 1] = e.on;
+        else { times.push(e.t); vals.push(e.on); }
+      }
+      tracks.push(morph
+        ? new THREE.NumberKeyframeTrack(`${o.uuid}.morphTargetInfluences`, times, vals.map((v) => (v ? 0 : 1)), THREE.InterpolateDiscrete)
+        : new THREE.BooleanKeyframeTrack(`${o.uuid}.visible`, times, vals));
+    }
+  }
+  return tracks;
+}
 function furniturePuppet(gltf, id) {
   const root = gltf.scene;
   const p = { entry: { name: id }, root, mixer: new THREE.AnimationMixer(root), clips: gltf.animations, toonables: [], outlines: [] };
@@ -3995,7 +4036,7 @@ async function buildOther(it, clipName, slot, anims, entry) {
     } catch (e) { disposePuppet(donor); throw e; }
   }
   const clip = new THREE.AnimationClip(clipName, it.duration,
-    [...toTracks(spliceTracks(anims ?? donor.clips, slot.segments, fitsUnder(donor.root))), ...(it.kind === "victory" || it.kind === "field" ? [] : mouthTracks(donor, slot))]);
+    [...toTracks(spliceTracks(anims ?? donor.clips, slot.segments, fitsUnder(donor.root))), ...(it.kind === "victory" || it.kind === "field" ? [] : [...mouthTracks(donor, slot), ...rendererTracks(donor, slot)])]);
   const a = donor.mixer.clipAction(clip);
   a.setLoop(THREE.LoopRepeat, Infinity);
   a.play();
@@ -4215,7 +4256,7 @@ async function loadCafe(id, picks = new Map()) {
 
     clearCafe();
     host.clips.push(new THREE.AnimationClip(clipName, it.duration,
-      [...toTracks(spliceTracks(mainAnims, mainSlot.segments, fitsUnder(host.root))), ...(it.kind === "victory" || it.kind === "field" ? [] : mouthTracks(host, mainSlot))]));
+      [...toTracks(spliceTracks(mainAnims, mainSlot.segments, fitsUnder(host.root))), ...(it.kind === "victory" || it.kind === "field" ? [] : [...mouthTracks(host, mainSlot), ...rendererTracks(host, mainSlot)])]));
     placeMain(mainSlot.anchor?.position, mainSlot.anchor?.yaw);
     let furnRun = null;
     if (furn) {
@@ -4458,7 +4499,7 @@ async function buildPreviewInteraction(it) {
       others.push(await buildOther(it, clipName, slot, await motions(slot)));
     }
     const clip = new THREE.AnimationClip(clipName, it.duration,
-      [...toTracks(spliceTracks(mainAnims, mainSlot.segments, fitsUnder(host.root))), ...(it.kind === "victory" || it.kind === "field" ? [] : mouthTracks(host, mainSlot))]);
+      [...toTracks(spliceTracks(mainAnims, mainSlot.segments, fitsUnder(host.root))), ...(it.kind === "victory" || it.kind === "field" ? [] : [...mouthTracks(host, mainSlot), ...rendererTracks(host, mainSlot)])]);
     let furnRun = null;
     if (furn) {
       const acc = new Map(), fits = fitsUnder(furn.root);
