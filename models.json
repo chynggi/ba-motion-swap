@@ -1,14 +1,14 @@
 {
  "repo": "kotonbu/BlueArchiveModels",
- "commit": "f7e700411cc58633148a6478ae76b76f1a5c99e7",
+ "commit": "edf983378dd31b90343573fbd0643ce7ae0d38e1",
  "models": [
   {
    "name": "Airi",
    "base": "Airi",
    "variant": "",
    "file": "Airi.glb",
-   "size": 2211920,
-   "sha": "f1ec3b92c79210559331fbc2f1b4c209121157e6",
+   "size": 2354724,
+   "sha": "d07f67741a33168d35cdd3ee64881f842303de16",
    "icon": 23000
   },
   {
@@ -34,8 +34,8 @@
    "base": "Akane",
    "variant": "Bunny Girl",
    "file": "Akane (Bunny Girl).glb",
-   "size": 3198168,
-   "sha": "1b934aa5a56844d1c6664e617d3351f412c39cf1",
+   "size": 3347224,
+   "sha": "8a5da904f09d7ef47c51dbdc761a3fae3f08014b",
    "icon": 20019
   },
   {
@@ -43,8 +43,8 @@
    "base": "Akane",
    "variant": "School Uniform",
    "file": "Akane (School Uniform).glb",
-   "size": 3090812,
-   "sha": "2ead706efd90a853db16b6ac02190eef3141f856",
+   "size": 3254656,
+   "sha": "6e0e75d9b6049286f312a5fc68e7ac313b3dce5d",
    "icon": 20057
   },
   {
@@ -61,8 +61,8 @@
    "base": "Akari",
    "variant": "New Year",
    "file": "Akari (New Year).glb",
-   "size": 5935476,
-   "sha": "a8a812f31c2aea1b3f02ca8d3ebc4423b0cebe15",
+   "size": 6090692,
+   "sha": "b45f08ac60ee8b270929cd6c7c19d37f3ac6832f",
    "icon": 20034
   },
   {
@@ -97,8 +97,8 @@
    "base": "Ako",
    "variant": "Dress",
    "file": "Ako (Dress).glb",
-   "size": 9655312,
-   "sha": "d52b2240b99a2ac4116568fc522ea75b4235ea16",
+   "size": 9796748,
+   "sha": "4fb079c6b4f427455c32cdaf38aa429a38b6eab5",
    "icon": 10087
   },
   {
@@ -124,8 +124,8 @@
    "base": "Arisu",
    "variant": "",
    "file": "Arisu.glb",
-   "size": 7675204,
-   "sha": "5cbf64421bc22339c8ead15fd033c6f570c05f3c",
+   "size": 7823912,
+   "sha": "10d75ab7dce14f2099b86eac5ee0a8a0b77bb9b8",
    "icon": 10015
   },
   {
@@ -133,8 +133,8 @@
    "base": "Arisu",
    "variant": "Battle",
    "file": "Arisu (Battle).glb",
-   "size": 10840448,
-   "sha": "67b5a62a1cdce43b181b477d979287b0f047e368",
+   "size": 10981600,
+   "sha": "17876d868ae6cad19231cdd797033e27aa25613e",
    "icon": 10134,
    "extras": [
     {
@@ -167,8 +167,8 @@
    "base": "Arisu",
    "variant": "Maid",
    "file": "Arisu (Maid).glb",
-   "size": 10588352,
-   "sha": "12a002112ee3caa86244c99e470cd8fea93aa906",
+   "size": 10726888,
+   "sha": "1baf9bf52705e1239c1c7bf8e486c65036583403",
    "icon": 10066
   },
   {
@@ -185,8 +185,8 @@
    "base": "Aru",
    "variant": "Dress",
    "file": "Aru (Dress).glb",
-   "size": 7747780,
-   "sha": "62ad9c375b67c4cbf14e0cc232e39e6ad73786e2",
+   "size": 7896592,
+   "sha": "4163e5f3ef35b6648c5ca5d06c4c16360fe7a237",
    "icon": 10089
   },
   {
@@ -194,8 +194,8 @@
    "base": "Aru",
    "variant": "New Year",
    "file": "Aru (New Year).glb",
-   "size": 7450720,
-   "sha": "86e51199bde3e74f34c4e242be074d8485820760",
+   "size": 7598536,
+   "sha": "35b5725c224dd8096f8e8953728ac28ceae90d72",
    "icon": 10031
   },
   {
@@ -230,8 +230,8 @@
    "base": "Asuna",
    "variant": "School Uniform",
    "file": "Asuna (School Uniform).glb",
-   "size": 8863704,
-   "sha": "84c8ba14aa7d7917104e07633c469aa29494c7da",
+   "size": 9000004,
+   "sha": "d23dbe48b4ea5d772544eac18504e1f9144fd8ab",
    "icon": 10112
   },
   {
@@ -248,8 +248,8 @@
    "base": "Atsuko",
    "variant": "Swimsuit",
    "file": "Atsuko (Swimsuit).glb",
-   "size": 4516908,
-   "sha": "de771ec04b7837c235f6db9dd8f27495cd86d9f4",
+   "size": 4677072,
+   "sha": "7d863bcb289e1b3e8902a2632ad006b533772516",
    "icon": 26013
   },
   {
@@ -275,8 +275,8 @@
    "base": "Ayane",
    "variant": "",
    "file": "Ayane.glb",
-   "size": 2078688,
-   "sha": "d65fb938947a46232cae682537893211a134bdfc",
+   "size": 2237968,
+   "sha": "26e43673bd9807c31fb9aa8e11b59492583bec5b",
    "icon": 23005
   },
   {
@@ -284,8 +284,8 @@
    "base": "Ayane",
    "variant": "Swimsuit",
    "file": "Ayane (Swimsuit).glb",
-   "size": 4629720,
-   "sha": "e3a3e2d1f9daeffbc1c74994077d1658cb4c8024",
+   "size": 4775448,
+   "sha": "9110eb436b648eef410ec0d8bd2eb09fc215ed27",
    "icon": 26007
   },
   {
@@ -311,8 +311,8 @@
    "base": "Azusa",
    "variant": "Swimsuit",
    "file": "Azusa (Swimsuit).glb",
-   "size": 6249608,
-   "sha": "743b191ad24a8683f51cb83b22724fa80ea17a9b",
+   "size": 6407052,
+   "sha": "476f4a9aab512549f8f11ee6b05d67fd8cf0b835",
    "icon": 10021
   },
   {
@@ -329,8 +329,8 @@
    "base": "Cherino",
    "variant": "Hot Spring",
    "file": "Cherino (Hot Spring).glb",
-   "size": 9104384,
-   "sha": "d0da85204cc4d4d3eb403513c4e17a3148189541",
+   "size": 9255648,
+   "sha": "b897e67f714a0c5a3c0c6e1d06f2ea3d3a9eabae",
    "icon": 20009
   },
   {
@@ -347,8 +347,8 @@
    "base": "Chiaki",
    "variant": "Swimsuit",
    "file": "Chiaki (Swimsuit).glb",
-   "size": 9938036,
-   "sha": "ea32e3c9666c712ee88d16dd31f808b3920f22ca",
+   "size": 10072304,
+   "sha": "3f257999eedfb618b0aa29febd6aefc1020aaef0",
    "icon": 26016
   },
   {
@@ -374,8 +374,8 @@
    "base": "Chinatsu",
    "variant": "Hot Spring",
    "file": "Chinatsu (Hot Spring).glb",
-   "size": 4655924,
-   "sha": "fb7127579eed216b480e52f5a0a57d25d18e411e",
+   "size": 4811040,
+   "sha": "5b979aa3922ce29c682b111af5fddcbdf8846eca",
    "icon": 10030
   },
   {
@@ -392,8 +392,8 @@
    "base": "Chise",
    "variant": "Swimsuit",
    "file": "Chise (Swimsuit).glb",
-   "size": 8096432,
-   "sha": "f1fe38d46f5a2d5421a17cc09c4d8c5e347b4ba1",
+   "size": 8251060,
+   "sha": "46f1ed0d4e100b1003552628f22f73f9e0c14242",
    "icon": 10047
   },
   {
@@ -410,8 +410,8 @@
    "base": "Eimi",
    "variant": "Battle",
    "file": "Eimi (Battle).glb",
-   "size": 10781560,
-   "sha": "6323e1f731d153d82a0213b7651bc72cff3afce3",
+   "size": 10939548,
+   "sha": "77e7c4967274be3d560fff2e48bf0fa9fdab8147",
    "icon": 10136
   },
   {
@@ -453,8 +453,8 @@
    "base": "Eri",
    "variant": "",
    "file": "Eri.glb",
-   "size": 17263456,
-   "sha": "1cabcf14ddf4bf078cbac7dc3aca0cfce2bff4dc",
+   "size": 17396232,
+   "sha": "0ce1d3d9d051abafccfafb7ca58fa6069c86dd26",
    "icon": 10125
   },
   {
@@ -471,8 +471,8 @@
    "base": "Erina",
    "variant": "",
    "file": "Erina.glb",
-   "size": 14727656,
-   "sha": "8e8c4429979afc8fc81031dfdcdc02f38df68a0a",
+   "size": 14890656,
+   "sha": "b0f00a83610b069ab5ae0b143fdc5484439960b2",
    "icon": 20062
   },
   {
@@ -480,8 +480,8 @@
    "base": "Fubuki",
    "variant": "",
    "file": "Fubuki.glb",
-   "size": 5470492,
-   "sha": "f8102b83cc9ea48d203656232e8008d7073cbc59",
+   "size": 5621708,
+   "sha": "5f543e0592206611967aefb41c0112769c77afa7",
    "icon": 16008
   },
   {
@@ -489,8 +489,8 @@
    "base": "Fubuki",
    "variant": "Swimsuit",
    "file": "Fubuki (Swimsuit).glb",
-   "size": 4448284,
-   "sha": "d7060d73941f4ee81d21b31a31a9bf9dc0110d9e",
+   "size": 4582140,
+   "sha": "64a54deeb2a41b42af5f72a2ed20b9bd1ba29dc0",
    "icon": 20037
   },
   {
@@ -516,8 +516,8 @@
    "base": "Fuuka",
    "variant": "New Year",
    "file": "Fuuka (New Year).glb",
-   "size": 3928608,
-   "sha": "fcdcc827b379501cd2b4588a5d2d31ff6de07bf9",
+   "size": 4086316,
+   "sha": "cfacaf477402119670bb1bbc3febda7989582bf5",
    "icon": 20022
   },
   {
@@ -606,8 +606,8 @@
    "base": "Hanae",
    "variant": "Christmas",
    "file": "Hanae (Christmas).glb",
-   "size": 3513816,
-   "sha": "7daf07c72d935a71aa1a88075cc474a97545f4aa",
+   "size": 3674732,
+   "sha": "35f0039580d02a74d0828179477c10ef5ff7a85f",
    "icon": 20021
   },
   {
@@ -624,8 +624,8 @@
    "base": "Hanako",
    "variant": "Swimsuit",
    "file": "Hanako (Swimsuit).glb",
-   "size": 7898752,
-   "sha": "fe4981252cefc3ed4d00bbfbc23b9992eafbef96",
+   "size": 8040668,
+   "sha": "eb5c16f28dc7549770e6fd67b5c15de73a823318",
    "icon": 10074
   },
   {
@@ -651,8 +651,8 @@
    "base": "Haruka",
    "variant": "",
    "file": "Haruka.glb",
-   "size": 4495104,
-   "sha": "eb65e8ed5ba271a6586e65566351ef7b7e495948",
+   "size": 4632168,
+   "sha": "d880c40b7d9e6521f8783022948d77a3ce2f634e",
    "icon": 16000
   },
   {
@@ -660,8 +660,8 @@
    "base": "Haruka",
    "variant": "Dress",
    "file": "Haruka (Dress).glb",
-   "size": 6760264,
-   "sha": "e64cae6a428340637018a5cd14b69f70555b6999",
+   "size": 6892104,
+   "sha": "963cf9f6d11eb092f448c390d57f3cba01948b42",
    "icon": 10141
   },
   {
@@ -669,8 +669,8 @@
    "base": "Haruka",
    "variant": "New Year",
    "file": "Haruka (New Year).glb",
-   "size": 3489936,
-   "sha": "29b373c09257d16f5aedbf6ee0178e0b23e49976",
+   "size": 3644896,
+   "sha": "c1a796ab50d78f384af9dd20e6b4f061b3da1696",
    "icon": 20025
   },
   {
@@ -714,8 +714,8 @@
    "base": "Hasumi",
    "variant": "Sportswear",
    "file": "Hasumi (Sportswear).glb",
-   "size": 5153380,
-   "sha": "9394aeb8eef1c9eda9111a2be11a23b06746ca55",
+   "size": 5303044,
+   "sha": "3f7dc1ec9771378bfa997380f77912a1fe35c5eb",
    "icon": 16011
   },
   {
@@ -723,8 +723,8 @@
    "base": "Hasumi",
    "variant": "Swimsuit",
    "file": "Hasumi (Swimsuit).glb",
-   "size": 6475352,
-   "sha": "cc06652870c82c5e30726c42b4587a3025c66632",
+   "size": 6620460,
+   "sha": "b6e1b47cd7ce7fa0281e2eebdafb73db13743308",
    "icon": 10124
   },
   {
@@ -795,8 +795,8 @@
    "base": "Himari",
    "variant": "",
    "file": "Himari.glb",
-   "size": 2354876,
-   "sha": "e060f14ddc4f5f788c74bd38e0c2e05ba75c7ec5",
+   "size": 2515276,
+   "sha": "2096a70e3b8999e8a00ccbd64d5d58cc9ea98307",
    "icon": 20020
   },
   {
@@ -804,8 +804,8 @@
    "base": "Himari",
    "variant": "Battle",
    "file": "Himari (Battle).glb",
-   "size": 9306044,
-   "sha": "0cad3d69451ff08c11c552d580035668286b668b",
+   "size": 9457996,
+   "sha": "0db4312b02fd0ac1d7b9d0f033f79c1aa3c7ddb5",
    "icon": 20054
   },
   {
@@ -822,8 +822,8 @@
    "base": "Hina",
    "variant": "Dress",
    "file": "Hina (Dress).glb",
-   "size": 14590252,
-   "sha": "81286563e0855052999e987b4b87911cbf9acf96",
+   "size": 14751100,
+   "sha": "80f184f21b9b4b1aee92c1ca36b6700a188c1cac",
    "icon": 10086
   },
   {
@@ -840,8 +840,8 @@
    "base": "Hina",
    "variant": "Swimsuit",
    "file": "Hina (Swimsuit).glb",
-   "size": 5805824,
-   "sha": "243d032c96facce9f0b8a3d877166d4da88cd0bc",
+   "size": 5829368,
+   "sha": "ebcc04f84b3474258b84c6d81822a7484a74a940",
    "icon": 10022
   },
   {
@@ -858,8 +858,8 @@
    "base": "Hinata",
    "variant": "Swimsuit",
    "file": "Hinata (Swimsuit).glb",
-   "size": 4096644,
-   "sha": "9723037c805278d10c974ea7a5ad6847e887f246",
+   "size": 4246596,
+   "sha": "d942a31d444178ae9b42b8162a8614c232e186f9",
    "icon": 20028
   },
   {
@@ -867,8 +867,8 @@
    "base": "Hiyori",
    "variant": "",
    "file": "Hiyori.glb",
-   "size": 4275400,
-   "sha": "0a6cbd880056df0f68ff847f455e26194b30c34e",
+   "size": 4429056,
+   "sha": "454b657c104051a3db79557789b151d226c07e7a",
    "icon": 20017
   },
   {
@@ -876,8 +876,8 @@
    "base": "Hiyori",
    "variant": "Swimsuit",
    "file": "Hiyori (Swimsuit).glb",
-   "size": 8397456,
-   "sha": "a48854b0d2db22fc205c77e30e831732c861d4c4",
+   "size": 8535012,
+   "sha": "a49e45c97055c1a593d926b521e1f532ccd192d6",
    "icon": 10102
   },
   {
@@ -894,8 +894,8 @@
    "base": "Hoshino",
    "variant": "Battle",
    "file": "Hoshino (Battle).glb",
-   "size": 12494116,
-   "sha": "4f599c19db42cf5599b717a24d7738f1f8ff856a",
+   "size": 12639448,
+   "sha": "2303b7f55d39bb097c57a45031bbc44bc732daed",
    "icon": 10099
   },
   {
@@ -921,8 +921,8 @@
    "base": "Ibuki",
    "variant": "",
    "file": "Ibuki.glb",
-   "size": 15650320,
-   "sha": "0c890ca4948cfd252f2562e477dae54867a93048",
+   "size": 15756004,
+   "sha": "ddc9b167d0733c21931e779bd6834de507f4f524",
    "icon": 16014
   },
   {
@@ -948,8 +948,8 @@
    "base": "Ichika",
    "variant": "Swimsuit",
    "file": "Ichika (Swimsuit).glb",
-   "size": 3575804,
-   "sha": "e494e360411690ee77d6d081ad70812e33d89d73",
+   "size": 3724672,
+   "sha": "a3fe19646e31d6b0aee901ebc529d3b45912b8f7",
    "icon": 26015
   },
   {
@@ -1002,8 +1002,8 @@
    "base": "Izumi",
    "variant": "New Year",
    "file": "Izumi (New Year).glb",
-   "size": 4421788,
-   "sha": "95c213063aaeda4d6ce896e14e2867c4469202ac",
+   "size": 4552496,
+   "sha": "130335ebb023ea51f57247e3dded7a403c482f09",
    "icon": 20043
   },
   {
@@ -1020,8 +1020,8 @@
    "base": "Izuna",
    "variant": "",
    "file": "Izuna.glb",
-   "size": 10411000,
-   "sha": "4d9c12e462f3484d4c8520438c5aa0b305b40d55",
+   "size": 10427080,
+   "sha": "cb91922e2ba4a946f6036d722b94410c2aaaf75b",
    "icon": 10014
   },
   {
@@ -1029,8 +1029,8 @@
    "base": "Izuna",
    "variant": "Swimsuit",
    "file": "Izuna (Swimsuit).glb",
-   "size": 8622896,
-   "sha": "1900c4ac2b5078ef4ebb981ce25d58719c33441e",
+   "size": 8647060,
+   "sha": "cded8251f3c796d526822a1f0d91da4d584a99d3",
    "icon": 10046
   },
   {
@@ -1047,8 +1047,8 @@
    "base": "Junko",
    "variant": "",
    "file": "Junko.glb",
-   "size": 7651484,
-   "sha": "a2096a9d2bdd42e477cbc67a3436f65f8e239476",
+   "size": 7789936,
+   "sha": "13967e934152a2f18b2187e1875de70f2badab05",
    "icon": 13007
   },
   {
@@ -1056,8 +1056,8 @@
    "base": "Junko",
    "variant": "New Year",
    "file": "Junko (New Year).glb",
-   "size": 7024864,
-   "sha": "6c607c2805743828914d5406d2c91a4d8a7e6528",
+   "size": 7143784,
+   "sha": "f3b80582037f672bf2145d1b8e68aebb97372192",
    "icon": 16012
   },
   {
@@ -1092,8 +1092,8 @@
    "base": "Kaho",
    "variant": "",
    "file": "Kaho.glb",
-   "size": 7358372,
-   "sha": "a9c10e3dd87f982b66af5d485ba6d44851e62c04",
+   "size": 7361552,
+   "sha": "073d25d1bd48ec733c4a9d2a3118650c11225170",
    "icon": 10065
   },
   {
@@ -1146,8 +1146,8 @@
    "base": "Karin",
    "variant": "Bunny Girl",
    "file": "Karin (Bunny Girl).glb",
-   "size": 5429624,
-   "sha": "16d207815dc59aefa51dfa704f46d35f83ad3c5f",
+   "size": 5613540,
+   "sha": "e33c9c61a08e0c6cd077451c214e1dcea157f71e",
    "icon": 10027
   },
   {
@@ -1155,8 +1155,8 @@
    "base": "Karin",
    "variant": "School Uniform",
    "file": "Karin (School Uniform).glb",
-   "size": 5588496,
-   "sha": "b8057b9c330c99195c2e9c3f43b69db8a0b4ee67",
+   "size": 5747112,
+   "sha": "8c05f5ff47bc46d752220b9c26e9ba3ee68de4bb",
    "icon": 26014
   },
   {
@@ -1164,8 +1164,8 @@
    "base": "Kasumi",
    "variant": "",
    "file": "Kasumi.glb",
-   "size": 11066144,
-   "sha": "117fdc97985a1e762ab0466a470c0948fbd6cfc6",
+   "size": 11227804,
+   "sha": "a51f5b6fa898f28d37e98f2b3ac650fa97088225",
    "icon": 10078
   },
   {
@@ -1191,8 +1191,8 @@
    "base": "Kayoko",
    "variant": "Dress",
    "file": "Kayoko (Dress).glb",
-   "size": 7137764,
-   "sha": "a2c2abecd22628b37a3d74fa4ebb7f6e1f767ae9",
+   "size": 7296972,
+   "sha": "37d8063c02e079d5c01b5b2d71a50755dde87489",
    "icon": 10088
   },
   {
@@ -1209,8 +1209,8 @@
    "base": "Kazusa",
    "variant": "",
    "file": "Kazusa.glb",
-   "size": 5720868,
-   "sha": "ce75051a34c48b4f75806fa2aa0f646546b5e58a",
+   "size": 5866764,
+   "sha": "bf41f66dc1adf98ac0a6e6cf2ee3dc1a2ad3de50",
    "icon": 10049
   },
   {
@@ -1304,8 +1304,8 @@
    "base": "Kikyou",
    "variant": "Swimsuit",
    "file": "Kikyou (Swimsuit).glb",
-   "size": 5258080,
-   "sha": "d567af82478be4d199a39fbe574f8328e6fc8e96",
+   "size": 5408660,
+   "sha": "d5c597e8a71a01fbe914ed69ffab8a822c711fee",
    "icon": 20047
   },
   {
@@ -1322,8 +1322,8 @@
    "base": "Kirara",
    "variant": "",
    "file": "Kirara.glb",
-   "size": 7892424,
-   "sha": "241dce43c70b7e549a44403ec2e48fb66e9c14d9",
+   "size": 8022420,
+   "sha": "3688d28c6a1c41542563671b8f6a8f257205e61e",
    "icon": 10093
   },
   {
@@ -1331,8 +1331,8 @@
    "base": "Kirino",
    "variant": "",
    "file": "Kirino.glb",
-   "size": 6115956,
-   "sha": "bb8dceb0141634ea9b052db3166606cd85373d68",
+   "size": 6258096,
+   "sha": "a3175172a9fe3eba48d0948b98f8d49c3457fcbe",
    "icon": 13012
   },
   {
@@ -1340,8 +1340,8 @@
    "base": "Kirino",
    "variant": "Swimsuit",
    "file": "Kirino (Swimsuit).glb",
-   "size": 4983684,
-   "sha": "38078485c1fd529230d4ceedd9fdfc763736bccc",
+   "size": 5126596,
+   "sha": "99f57e4e55764c46ba33d692b0d6a42b556ed253",
    "icon": 26012
   },
   {
@@ -1349,8 +1349,8 @@
    "base": "Kisaki",
    "variant": "",
    "file": "Kisaki.glb",
-   "size": 5453068,
-   "sha": "f622268f204f57c75e6a4751ba84e3d0e88114d4",
+   "size": 5618416,
+   "sha": "9a0638f6473d5e57fde7262d71478e22568bae30",
    "icon": 20039
   },
   {
@@ -1376,8 +1376,8 @@
    "base": "Koharu",
    "variant": "Swimsuit",
    "file": "Koharu (Swimsuit).glb",
-   "size": 10505292,
-   "sha": "68a5e1fe846cc8892a55d10406bf4414550b3699",
+   "size": 10649984,
+   "sha": "168893f2c638ce7aabeaaac0101a11ef031d4a0d",
    "icon": 16013
   },
   {
@@ -1385,8 +1385,8 @@
    "base": "Kokona",
    "variant": "",
    "file": "Kokona.glb",
-   "size": 5921584,
-   "sha": "7676fdd9b63052d9a91583a46ea7b5128447430e",
+   "size": 6057112,
+   "sha": "16ea2495f6291a92f9cb63ae4827b7612843beca",
    "icon": 10050
   },
   {
@@ -1403,8 +1403,8 @@
    "base": "Konoka",
    "variant": "",
    "file": "Konoka.glb",
-   "size": 8714672,
-   "sha": "29424488c40c4fad4046c49ca367e65d88bc7f44",
+   "size": 8854232,
+   "sha": "4bdb6e949734e693f080cff887f0aa61d5925af3",
    "icon": 10137
   },
   {
@@ -1421,8 +1421,8 @@
    "base": "Kotama",
    "variant": "Camping",
    "file": "Kotama (Camping).glb",
-   "size": 8076680,
-   "sha": "b7b945d45f2d6c8564c3c24caddc5e588b996a42",
+   "size": 8226944,
+   "sha": "769eb234fdef16dfe8af66227a59e5a319c6881f",
    "icon": 10084
   },
   {
@@ -1448,8 +1448,8 @@
    "base": "Kotori",
    "variant": "Cheerleader",
    "file": "Kotori (Cheerleader).glb",
-   "size": 6790340,
-   "sha": "f7e8a65e1f136ca2981154b1792ac49223caf5be",
+   "size": 6935448,
+   "sha": "0f4ccb095ff55ef20481cdc9ee77b47dd30df484",
    "icon": 10076
   },
   {
@@ -1457,8 +1457,8 @@
    "base": "Koyuki",
    "variant": "",
    "file": "Koyuki.glb",
-   "size": 6938676,
-   "sha": "327f91b276412c256a110633893f9337703ffc3c",
+   "size": 6958772,
+   "sha": "ad0f379c53007ae7b5bb2a97074abf5f50f1cc1a",
    "icon": 10063
   },
   {
@@ -1466,8 +1466,8 @@
    "base": "Koyuki",
    "variant": "Pajama",
    "file": "Koyuki (Pajama).glb",
-   "size": 4713800,
-   "sha": "efd30a783efa52ed370c016f77390daca6b5b31b",
+   "size": 4735404,
+   "sha": "497daf686e556726979c902054e4bb4b60c71f1e",
    "icon": 20056
   },
   {
@@ -1475,8 +1475,8 @@
    "base": "Kurumi",
    "variant": "",
    "file": "Kurumi.glb",
-   "size": 11785936,
-   "sha": "18dacc1832a443c5ab71d0f98f53c1164303f503",
+   "size": 11947172,
+   "sha": "38b4750849005099334590d5280ca8941fafa55b",
    "icon": 10140
   },
   {
@@ -1502,8 +1502,8 @@
    "base": "Makoto",
    "variant": "",
    "file": "Makoto.glb",
-   "size": 4580476,
-   "sha": "f8df737ed5b4ec18c3903f5781b59bb7f307877d",
+   "size": 4591260,
+   "sha": "038f1082c34a956aec1f349db7044b67f0a658ec",
    "icon": 20033
   },
   {
@@ -1511,8 +1511,8 @@
    "base": "Makoto",
    "variant": "Swimsuit",
    "file": "Makoto (Swimsuit).glb",
-   "size": 12489304,
-   "sha": "082a9db82ac646be95330b1181baaa3170888d5f",
+   "size": 12506916,
+   "sha": "b2fe81ee62313dd03c4114937ba5c452b239ef19",
    "icon": 10146
   },
   {
@@ -1547,8 +1547,8 @@
    "base": "Mari",
    "variant": "",
    "file": "Mari.glb",
-   "size": 1914176,
-   "sha": "681cfe30ebf38467d9a21059a73d43b5a8f51e3b",
+   "size": 2074304,
+   "sha": "21b7c771db51b895bb9383b14f39b0f6fa67b290",
    "icon": 23008
   },
   {
@@ -1556,8 +1556,8 @@
    "base": "Mari",
    "variant": "Idol",
    "file": "Mari (Idol).glb",
-   "size": 8105704,
-   "sha": "bd92f9b83e28b339b925a7f4e7c1e2e8df2e9009",
+   "size": 8253408,
+   "sha": "a80f7d32df909ec60c534031596768c2ed5e630f",
    "icon": 10105
   },
   {
@@ -1565,8 +1565,8 @@
    "base": "Mari",
    "variant": "Sportswear",
    "file": "Mari (Sportswear).glb",
-   "size": 7750924,
-   "sha": "fdafbcdd85dbbdab3e792169530f95179015e89a",
+   "size": 7899204,
+   "sha": "cae3a4cafe3c6e7a0f972d3abdbc84326cb78f31",
    "icon": 10054
   },
   {
@@ -1574,8 +1574,8 @@
    "base": "Marina",
    "variant": "",
    "file": "Marina.glb",
-   "size": 8054188,
-   "sha": "f4feb738fb534416cf896da358a8582f92db08ed",
+   "size": 8193528,
+   "sha": "f68985c8abf676aea697ae2242b1ab004bd873f6",
    "icon": 10037
   },
   {
@@ -1601,8 +1601,8 @@
    "base": "Mashiro",
    "variant": "Swimsuit",
    "file": "Mashiro (Swimsuit).glb",
-   "size": 2297024,
-   "sha": "35f841c4cbbcd8f83a4a5e66bf33b3d2b1d684a3",
+   "size": 2451576,
+   "sha": "b8e65ff03e6719d53b0c4412259543eb62e0471c",
    "icon": 20004
   },
   {
@@ -1628,8 +1628,8 @@
    "base": "Megu",
    "variant": "",
    "file": "Megu.glb",
-   "size": 6722560,
-   "sha": "33c2373722982aa71331a73c5523e377a33974e4",
+   "size": 6765584,
+   "sha": "a9de1a48558361360efd87eb644cfc75dbb5de30",
    "icon": 10060
   },
   {
@@ -1637,8 +1637,8 @@
    "base": "Meru",
    "variant": "",
    "file": "Meru.glb",
-   "size": 7975044,
-   "sha": "6a08732bb3c1e64b5cfac7b8dada4276af92e841",
+   "size": 8106808,
+   "sha": "7018bf4b4e90f0676e668297569b4bfaebef4088",
    "icon": 10075
   },
   {
@@ -1646,8 +1646,8 @@
    "base": "Michiru",
    "variant": "",
    "file": "Michiru.glb",
-   "size": 8216680,
-   "sha": "967cf6efcb135d2340bd12bb9b945842e45b96c4",
+   "size": 8352940,
+   "sha": "41c7685260126367affee911b4f0c9b8228f6bc9",
    "icon": 16009
   },
   {
@@ -1655,8 +1655,8 @@
    "base": "Michiru",
    "variant": "Dress",
    "file": "Michiru (Dress).glb",
-   "size": 5491016,
-   "sha": "f4d99f11974302e5cbf0207b0f9849d876653b17",
+   "size": 5624048,
+   "sha": "f4fe786d45dec10b56b8323967880df7faeda9a9",
    "icon": 20053
   },
   {
@@ -1664,8 +1664,8 @@
    "base": "Midori",
    "variant": "",
    "file": "Midori.glb",
-   "size": 4096640,
-   "sha": "b571b63f822ce64eb93b627587e9c669177a34d7",
+   "size": 4260324,
+   "sha": "93244cde53901416e8f1297582e94b4ea8285cf7",
    "icon": 10016
   },
   {
@@ -1682,8 +1682,8 @@
    "base": "Midori",
    "variant": "Maid",
    "file": "Midori (Maid).glb",
-   "size": 6156960,
-   "sha": "85355206a1ca89e79e5e365923d72cb3ef5654f0",
+   "size": 6308000,
+   "sha": "49ce0b03e038f3a108c557ce2900b008b3a4bcbd",
    "icon": 10095
   },
   {
@@ -1718,8 +1718,8 @@
    "base": "Mimori",
    "variant": "",
    "file": "Mimori.glb",
-   "size": 6276400,
-   "sha": "1ec94dc622e5c7609bab11d3f525096ca0bdf88e",
+   "size": 6431080,
+   "sha": "0ef9bf01c3812fc7074bf9c0bb4e48a56e0438ba",
    "icon": 10034
   },
   {
@@ -1736,8 +1736,8 @@
    "base": "Mina",
    "variant": "",
    "file": "Mina.glb",
-   "size": 5798804,
-   "sha": "e6b3925e39885adcf79f1a801eaaf7165d3a3b38",
+   "size": 5955580,
+   "sha": "ee811b1a7b4863e08685bf534322b0b0a3b4768a",
    "icon": 10070
   },
   {
@@ -1754,8 +1754,8 @@
    "base": "Mine",
    "variant": "Idol",
    "file": "Mine (Idol).glb",
-   "size": 8734752,
-   "sha": "4ccdc7c92d90a5825f8a0c2f8cc441b729c270ea",
+   "size": 8884492,
+   "sha": "47c3209de535a5ca29eba091a6d6dafc30217c07",
    "icon": 16016
   },
   {
@@ -1763,8 +1763,8 @@
    "base": "Minori",
    "variant": "",
    "file": "Minori.glb",
-   "size": 4891336,
-   "sha": "a320c6b1ce17a747353876a51d6f8af268bb0588",
+   "size": 5033020,
+   "sha": "146168575d0f628341bdc470c0a715e2d0118544",
    "icon": 20026
   },
   {
@@ -1772,8 +1772,8 @@
    "base": "Misaka Mikoto",
    "variant": "",
    "file": "Misaka Mikoto.glb",
-   "size": 8015096,
-   "sha": "065c9d89b9e240504f3f7a66d6f4e1e9e6354308",
+   "size": 8174196,
+   "sha": "db2f4997052b3ba536b9a7936b945c541f4cab3a",
    "icon": 10079
   },
   {
@@ -1799,8 +1799,8 @@
    "base": "Miyako",
    "variant": "",
    "file": "Miyako.glb",
-   "size": 6884768,
-   "sha": "6f1ee49997a92aab0409fd058ecde8e6fc3c07ef",
+   "size": 7039192,
+   "sha": "702cb046ca9e0ceaac4ed2022bb802db8b1c86da",
    "icon": 10038
   },
   {
@@ -1826,8 +1826,8 @@
    "base": "Miyu",
    "variant": "",
    "file": "Miyu.glb",
-   "size": 6635512,
-   "sha": "a076a44da7d49298d350447419d033920a770f73",
+   "size": 6790588,
+   "sha": "0e25e74a11c5f6e7fce7f37edbc414362839c4b3",
    "icon": 10039
   },
   {
@@ -1844,8 +1844,8 @@
    "base": "Moe",
    "variant": "",
    "file": "Moe.glb",
-   "size": 2063092,
-   "sha": "ae9c21cb0986e838392d0df8755c336eb3a9fbc0",
+   "size": 2211536,
+   "sha": "b05a3fafa493fc75ca87c1b545ce533aa0f8099f",
    "icon": 20018
   },
   {
@@ -1862,8 +1862,8 @@
    "base": "Momiji",
    "variant": "",
    "file": "Momiji.glb",
-   "size": 8425892,
-   "sha": "2f3307a121e7e488bac803d8e987e990c4d8dc28",
+   "size": 8579608,
+   "sha": "f5198b68a5db9222e758b7a276cc654313f00ecd",
    "icon": 13013
   },
   {
@@ -1871,8 +1871,8 @@
    "base": "Momoi",
    "variant": "",
    "file": "Momoi.glb",
-   "size": 4612336,
-   "sha": "a9b4bbe6889af9a2b400cb829b5fc6c2d541dd97",
+   "size": 4767100,
+   "sha": "167031da8e3dc1af1a7ea81aa461bb7810ac970e",
    "icon": 13011
   },
   {
@@ -1889,8 +1889,8 @@
    "base": "Momoi",
    "variant": "Maid",
    "file": "Momoi (Maid).glb",
-   "size": 6173108,
-   "sha": "fa11f48677dc27ef2ea7f59aceea57c8f94197fd",
+   "size": 6311816,
+   "sha": "690f090878ea64244bc6c7a250d1c65b74c14c64",
    "icon": 10094
   },
   {
@@ -1907,8 +1907,8 @@
    "base": "Mutsuki",
    "variant": "Dress",
    "file": "Mutsuki (Dress).glb",
-   "size": 4793492,
-   "sha": "2d23bf4d7b77e463a4cfabdf304e51c05b452aa4",
+   "size": 4938812,
+   "sha": "f5b1e019b7001e0355014edfc33594f281249e0b",
    "icon": 20059
   },
   {
@@ -1934,8 +1934,8 @@
    "base": "Nagisa",
    "variant": "Swimsuit",
    "file": "Nagisa (Swimsuit).glb",
-   "size": 4717612,
-   "sha": "d03d99dcb6d0d9838e216d86699a86c07d87745a",
+   "size": 4873780,
+   "sha": "f0597f5daa6178a0a9293e963019baa5b9632394",
    "icon": 20048
   },
   {
@@ -1961,8 +1961,8 @@
    "base": "Nagusa",
    "variant": "Swimsuit",
    "file": "Nagusa (Swimsuit).glb",
-   "size": 9501132,
-   "sha": "3b940a39812f85f2a612722ec1ef85b962c7f99f",
+   "size": 9657880,
+   "sha": "333fd535e923d0c4e584c0ed9fe90c907348c890",
    "icon": 10142
   },
   {
@@ -1997,8 +1997,8 @@
    "base": "Neru",
    "variant": "",
    "file": "Neru.glb",
-   "size": 8552428,
-   "sha": "f012af2af2236f4e90dc0a254da7086655bbf723",
+   "size": 8564020,
+   "sha": "43e181bffb1a3434945775842b6fdb5dfeefbf06",
    "icon": 10008
   },
   {
@@ -2024,8 +2024,8 @@
    "base": "Niko",
    "variant": "",
    "file": "Niko.glb",
-   "size": 7899252,
-   "sha": "3c01f590d5889ec58d99eb75181e5662ff3ed717",
+   "size": 8051148,
+   "sha": "b5ee27cc0b627368071fbf03bec0eb6d57a41c61",
    "icon": 10139
   },
   {
@@ -2042,8 +2042,8 @@
    "base": "Niya",
    "variant": "",
    "file": "Niya.glb",
-   "size": 4029388,
-   "sha": "50c3d901369bc4904c39a160f0fc477aa3cb48d4",
+   "size": 4180300,
+   "sha": "b76f79403b7b5f82d07f2e1c0433da4bae81189c",
    "icon": 20046
   },
   {
@@ -2096,8 +2096,8 @@
    "base": "Nonomi",
    "variant": "Swimsuit",
    "file": "Nonomi (Swimsuit).glb",
-   "size": 5074568,
-   "sha": "d5a307fb568e76fd5ca86b43b393bd707c04031b",
+   "size": 5231996,
+   "sha": "2d2147fc02291fd380a83a0ebdaa3f04e5af4383",
    "icon": 10044
   },
   {
@@ -2105,8 +2105,8 @@
    "base": "Nozomi",
    "variant": "",
    "file": "Nozomi.glb",
-   "size": 6313740,
-   "sha": "2cdffea2ef11c6021beb74ff6a0ba7f38d568178",
+   "size": 6441368,
+   "sha": "bb00f8cee698bb4eb5f3eb6bfa260be25a3bcd1b",
    "icon": 10118
   },
   {
@@ -2123,8 +2123,8 @@
    "base": "Otogi",
    "variant": "",
    "file": "Otogi.glb",
-   "size": 16592392,
-   "sha": "535fd8e4a25888183b53d045219358a0bf78483f",
+   "size": 16739076,
+   "sha": "9b863c55ed00ee37a73cf44c25e738f3527c7c55",
    "icon": 16020
   },
   {
@@ -2132,8 +2132,8 @@
    "base": "Pina",
    "variant": "",
    "file": "Pina.glb",
-   "size": 4190756,
-   "sha": "e35c974da33e6737accc637faead5fee0c0c218c",
+   "size": 4340944,
+   "sha": "e31a717a5b328844d03c79a824e7e6a64f55a820",
    "icon": 16004
   },
   {
@@ -2141,8 +2141,8 @@
    "base": "Pina",
    "variant": "Guide",
    "file": "Pina (Guide).glb",
-   "size": 4283740,
-   "sha": "62f0d60e4e8c7573c1d5482cf3444cda65e75e45",
+   "size": 4427344,
+   "sha": "9cba14768927d97a3f5142c43e3e95a6816996ef",
    "icon": 20045
   },
   {
@@ -2150,8 +2150,8 @@
    "base": "Rabu",
    "variant": "",
    "file": "Rabu.glb",
-   "size": 8464072,
-   "sha": "179fa688e45761bb69812d48376568c2c5b0b075",
+   "size": 8568936,
+   "sha": "21001791d99a1df3bfeeb0cc8518ea49081a7691",
    "icon": 16018
   },
   {
@@ -2168,8 +2168,8 @@
    "base": "Rei",
    "variant": "",
    "file": "Rei.glb",
-   "size": 8390544,
-   "sha": "e6c83ef3ef226f7af04bf55622ea27cd59cb5b47",
+   "size": 8519380,
+   "sha": "71f2e335e2bbbd81a02a056c4971c9e3ed57e906",
    "icon": 10115
   },
   {
@@ -2177,8 +2177,8 @@
    "base": "Reijo",
    "variant": "",
    "file": "Reijo.glb",
-   "size": 6710628,
-   "sha": "ef51ffd6ac8133f2ce0d1e47ebca640013988312",
+   "size": 6862676,
+   "sha": "c5a00682802c753d18ffc23e84ac908461b05482",
    "icon": 10104
   },
   {
@@ -2186,8 +2186,8 @@
    "base": "Reisa",
    "variant": "",
    "file": "Reisa.glb",
-   "size": 5806536,
-   "sha": "72856627d1037b93c01fe99ae0cf31a31a8a5f06",
+   "size": 5957396,
+   "sha": "18c27883fb8f1f51be078f0e8601fb7f1be29010",
    "icon": 10068
   },
   {
@@ -2220,8 +2220,8 @@
    "base": "Rena",
    "variant": "",
    "file": "Rena.glb",
-   "size": 10056152,
-   "sha": "7ccd550f69c4b5ef2b014f10e54bc8d03e2fabae",
+   "size": 10188832,
+   "sha": "b8af6a5c55131a9e86b45650f733f4723ce2447b",
    "icon": 10138
   },
   {
@@ -2229,8 +2229,8 @@
    "base": "Renge",
    "variant": "",
    "file": "Renge.glb",
-   "size": 9463452,
-   "sha": "c46194e13e11080d110f620fc8f8264cc7d5cb55",
+   "size": 9611400,
+   "sha": "199aecc371539d7680ae64e7deba257bff55e28b",
    "icon": 10082
   },
   {
@@ -2247,8 +2247,8 @@
    "base": "Rio",
    "variant": "",
    "file": "Rio.glb",
-   "size": 2894536,
-   "sha": "d81c9e8874b90c58f5709d78d915bde74ddda565",
+   "size": 3052992,
+   "sha": "2f04d849c89bdbc6d925f7ae259bed85e081ad27",
    "icon": 20041
   },
   {
@@ -2256,8 +2256,8 @@
    "base": "Rio",
    "variant": "Battle",
    "file": "Rio (Battle).glb",
-   "size": 5561916,
-   "sha": "6e651ae63b7bce7323523516be1df4a069c19342",
+   "size": 5719352,
+   "sha": "4d40759520e4bb643b363f1c686e36e62e6f5687",
    "icon": 10133
   },
   {
@@ -2283,8 +2283,8 @@
    "base": "Ritsu",
    "variant": "",
    "file": "Ritsu.glb",
-   "size": 5152744,
-   "sha": "ad27a58f75b8e96f896b8096439f9586cd51ae99",
+   "size": 5302568,
+   "sha": "ac45ac5275b2bf0014664a3b4ef42a1c63a1b4b0",
    "icon": 20050
   },
   {
@@ -2346,8 +2346,8 @@
    "base": "Saori",
    "variant": "Dress",
    "file": "Saori (Dress).glb",
-   "size": 6906732,
-   "sha": "987fe6784feca3ed8d637d2541cdac14fadd3e7d",
+   "size": 7073576,
+   "sha": "d4c03281998b060fd03ae1e526bfd64255aae8aa",
    "icon": 10116
   },
   {
@@ -2364,8 +2364,8 @@
    "base": "Saori",
    "variant": "Swimsuit",
    "file": "Saori (Swimsuit).glb",
-   "size": 8708504,
-   "sha": "d2e94ba9e59503ef8966a48a24fd094d7d0ca546",
+   "size": 8863636,
+   "sha": "c0c5704e5fc0643e8779ffcb850b74f40f6ca150",
    "icon": 10101
   },
   {
@@ -2373,8 +2373,8 @@
    "base": "Saten Ruiko",
    "variant": "",
    "file": "Saten Ruiko.glb",
-   "size": 2078468,
-   "sha": "a8d6f13c06e7c625f9b4d96e37ed1119fd571039",
+   "size": 2222632,
+   "sha": "59f915c1ad85ccc78d1980b304e8f6a6859ced2b",
    "icon": 26011
   },
   {
@@ -2382,8 +2382,8 @@
    "base": "Satsuki",
    "variant": "",
    "file": "Satsuki.glb",
-   "size": 4342948,
-   "sha": "2947b085f7ef2b3ed34c95be24b41bedd5d324cd",
+   "size": 4500824,
+   "sha": "36e19df2a25bc73ade2a974fcfff93175814449d",
    "icon": 20040
   },
   {
@@ -2436,8 +2436,8 @@
    "base": "Sena",
    "variant": "",
    "file": "Sena.glb",
-   "size": 4566180,
-   "sha": "e97e8bba1888b55b04349a8fe464e7311c531b2b",
+   "size": 4732656,
+   "sha": "5b8c2282db88bfe61d8d66891d0f9aad69e6e3b2",
    "icon": 20012
   },
   {
@@ -2454,8 +2454,8 @@
    "base": "Serika",
    "variant": "",
    "file": "Serika.glb",
-   "size": 4199004,
-   "sha": "b0df95e48fd88fa7e7ef5f3c43ddfc3f468cbc7c",
+   "size": 4346100,
+   "sha": "c5dee84b8ca1cdf04a314a70e360899a0cbfc251",
    "icon": 13008
   },
   {
@@ -2463,8 +2463,8 @@
    "base": "Serika",
    "variant": "New Year",
    "file": "Serika (New Year).glb",
-   "size": 4151936,
-   "sha": "b1512f365eb2ef6debcd4dab9516a0917bc3c9b2",
+   "size": 4306412,
+   "sha": "ede77df2023c636a26fedb64b3e283968a392023",
    "icon": 20011
   },
   {
@@ -2490,8 +2490,8 @@
    "base": "Serina",
    "variant": "Christmas",
    "file": "Serina (Christmas).glb",
-   "size": 6252052,
-   "sha": "87496302d2b9a203bfe5256c87884393a02e1325",
+   "size": 6409644,
+   "sha": "985c4e1ca8c6fc563b5bfeb28c5edd2a07410327",
    "icon": 10056
   },
   {
@@ -2499,8 +2499,8 @@
    "base": "Shigure",
    "variant": "",
    "file": "Shigure.glb",
-   "size": 6068364,
-   "sha": "a3a9080252c668996e336c122c7d63e7a04840c4",
+   "size": 6202484,
+   "sha": "1ef9efec59655fa449acfe1cfc3bd44d9d8b69e1",
    "icon": 10055
   },
   {
@@ -2535,8 +2535,8 @@
    "base": "Shiroko",
    "variant": "",
    "file": "Shiroko.glb",
-   "size": 5340784,
-   "sha": "75884b075276624a6dfaa8de58b3e33174f889a7",
+   "size": 5505652,
+   "sha": "b04f277256ac2e5106ebfde31ad4bfe4806ac25c",
    "icon": 10010
   },
   {
@@ -2562,8 +2562,8 @@
    "base": "Shiroko＊Terror",
    "variant": "",
    "file": "Shiroko＊Terror.glb",
-   "size": 10569852,
-   "sha": "e8c587653c2544063d25c4d3b671650d525ab686",
+   "size": 10735116,
+   "sha": "a19916e427863a0b541c04369bf4506d4d65825c",
    "icon": 10100
   },
   {
@@ -2580,8 +2580,8 @@
    "base": "Shizuko",
    "variant": "",
    "file": "Shizuko.glb",
-   "size": 2834924,
-   "sha": "c7cd13dc5908c1688ceff000e7417e0290104bae",
+   "size": 2983992,
+   "sha": "c4fe5dbbc9e4d69f45c8d4269c2eb4a8526b223e",
    "icon": 23006
   },
   {
@@ -2589,8 +2589,8 @@
    "base": "Shizuko",
    "variant": "Swimsuit",
    "file": "Shizuko (Swimsuit).glb",
-   "size": 3903244,
-   "sha": "587817e1bbceff12dba2196d5913d46ef1cfdfb0",
+   "size": 4036168,
+   "sha": "03f405765bba4b20a439c5ee3e173db81a030cfe",
    "icon": 26008
   },
   {
@@ -2598,8 +2598,8 @@
    "base": "Shokuhou Misaki",
    "variant": "",
    "file": "Shokuhou Misaki.glb",
-   "size": 6962688,
-   "sha": "499437c55342334b504eb5e3dcdea77cb80bc1bf",
+   "size": 7106084,
+   "sha": "a3c2b93020899f9ffbddf391e3c3b9f6534f926d",
    "icon": 10080
   },
   {
@@ -2645,8 +2645,8 @@
    "base": "Subaru",
    "variant": "",
    "file": "Subaru.glb",
-   "size": 10703104,
-   "sha": "f52a150e8f918a5b6f6c589b5cdcc292f3c42699",
+   "size": 10838816,
+   "sha": "d5cc0c8a5924be3b32e82fce99a67369d90f6f48",
    "icon": 10130
   },
   {
@@ -2663,8 +2663,8 @@
    "base": "Sumire",
    "variant": "Part-Timer",
    "file": "Sumire (Part-Timer).glb",
-   "size": 3968584,
-   "sha": "77638a013c6e25dddae8ed3740e43a4bc5de5a9d",
+   "size": 4118408,
+   "sha": "0bb92dad18d046984f4635aa49c6a811cb84280c",
    "icon": 20044
   },
   {
@@ -2699,8 +2699,8 @@
    "base": "Takane",
    "variant": "",
    "file": "Takane.glb",
-   "size": 10123876,
-   "sha": "11fce964e4d9f445edff83b1985a3271df8b5b7b",
+   "size": 10271956,
+   "sha": "668380fbd367134a774a43b9ab296cdc2816449b",
    "icon": 10131
   },
   {
@@ -2726,8 +2726,8 @@
    "base": "Toki",
    "variant": "Battle",
    "file": "Toki (Battle).glb",
-   "size": 11665360,
-   "sha": "019b81f40347e9c8308983f8da2035cf8e7a111b",
+   "size": 11827924,
+   "sha": "10d7f72e422242d969bf718cf84d9fe96cfb0f27",
    "icon": 16019,
    "extras": [
     {
@@ -2769,8 +2769,8 @@
    "base": "Tomoe",
    "variant": "",
    "file": "Tomoe.glb",
-   "size": 5190396,
-   "sha": "70808fa59ecfe8dda8a1c83b29e0bbaabacf1f8b",
+   "size": 5325752,
+   "sha": "794ed5e03175bec9b9a0e6978d97678857653191",
    "icon": 16007
   },
   {
@@ -2778,8 +2778,8 @@
    "base": "Tomoe",
    "variant": "Qipao",
    "file": "Tomoe (Qipao).glb",
-   "size": 6954324,
-   "sha": "6a3abb40474107208ba9a1f5231d3d85eb447446",
+   "size": 7113056,
+   "sha": "eaa50bef8bdecf65b891d64e0c7b9f8cf53c90aa",
    "icon": 20038
   },
   {
@@ -2805,8 +2805,8 @@
    "base": "Tsubaki",
    "variant": "Guide",
    "file": "Tsubaki (Guide).glb",
-   "size": 3990576,
-   "sha": "5e114cf2032c7d9775a246c8329fb07289ee407b",
+   "size": 4146488,
+   "sha": "0b0db1099f8b3e5530ce5bcaff437255b3099fa8",
    "icon": 20035
   },
   {
@@ -2823,8 +2823,8 @@
    "base": "Tsukuyo",
    "variant": "Dress",
    "file": "Tsukuyo (Dress).glb",
-   "size": 9120584,
-   "sha": "ff38c0ea279de5b1588d63fdc2224565212b0a23",
+   "size": 9265680,
+   "sha": "b9885a17d8f3e3b07a4f059180d80e3670fe1b7c",
    "icon": 10132
   },
   {
@@ -2859,8 +2859,8 @@
    "base": "Ui",
    "variant": "",
    "file": "Ui.glb",
-   "size": 6524612,
-   "sha": "01bbb5652d0b32ec59da80f28f50e7a6ff9f8094",
+   "size": 6671852,
+   "sha": "ae338176139f3dcd570e2a60694f4394387f9475",
    "icon": 10035
   },
   {
@@ -2868,8 +2868,8 @@
    "base": "Ui",
    "variant": "Swimsuit",
    "file": "Ui (Swimsuit).glb",
-   "size": 9118160,
-   "sha": "72bc7235da6716147e0902931f1a2ded5133ecf5",
+   "size": 9265096,
+   "sha": "fa4001767d0c05788b2e2aa71ca3ef2fac01be26",
    "icon": 10073
   },
   {
@@ -2904,8 +2904,8 @@
    "base": "Utaha",
    "variant": "Cheerleader",
    "file": "Utaha (Cheerleader).glb",
-   "size": 6787972,
-   "sha": "3e927e75ab0752512a59022a5e1913092ea17a42",
+   "size": 6924692,
+   "sha": "979c4ab8faab36ee0b2b20bbc3fc80c6fee6700c",
    "icon": 10051
   },
   {
@@ -2931,8 +2931,8 @@
    "base": "Wakamo",
    "variant": "Swimsuit",
    "file": "Wakamo (Swimsuit).glb",
-   "size": 13908620,
-   "sha": "acfeb13bf993411e53c38c99ade8e69d943c176b",
+   "size": 14066696,
+   "sha": "0ed9f08e4979187c505bf760fc163b89c1eac69e",
    "icon": 10043
   },
   {
@@ -2940,8 +2940,8 @@
    "base": "Yakumo",
    "variant": "",
    "file": "Yakumo.glb",
-   "size": 4900124,
-   "sha": "15fd7078bd489f67c0193e1ad9a1f8a3cf039dd4",
+   "size": 5051164,
+   "sha": "215b78831c1b2fd74ac4d0cee22780c1cfae08a6",
    "icon": 20052
   },
   {
@@ -2976,8 +2976,8 @@
    "base": "Yukari",
    "variant": "Swimsuit",
    "file": "Yukari (Swimsuit).glb",
-   "size": 7369940,
-   "sha": "b6bfb84d75bcb1106eb96254598cbaf728f393ba",
+   "size": 7502548,
+   "sha": "e73dbb0799610e0421878a5c3d491be6e44eaa18",
    "icon": 10121
   },
   {
@@ -3012,8 +3012,8 @@
    "base": "Yuuka",
    "variant": "Sportswear",
    "file": "Yuuka (Sportswear).glb",
-   "size": 9093156,
-   "sha": "b1b2a5c987bd32c41ba48bfd26cb8825a9b00ee1",
+   "size": 9234396,
+   "sha": "c39075aac062bc506a71bbfa8994b2e86fa5e851",
    "icon": 10053
   },
   {
@@ -3021,8 +3021,8 @@
    "base": "Yuzu",
    "variant": "",
    "file": "Yuzu.glb",
-   "size": 4927036,
-   "sha": "e07a3baf02d36560fb190ffc1e8dc2077aefa67d",
+   "size": 5079464,
+   "sha": "19965b540ebbdb543b0387fdfb92458330435c85",
    "icon": 10018
   },
   {
@@ -3057,8 +3057,8 @@
    "base": "Yuzu",
    "variant": "Maid",
    "file": "Yuzu (Maid).glb",
-   "size": 6114528,
-   "sha": "7a7c858638ec27c247866fc85cdcc64f975c2511",
+   "size": 6266344,
+   "sha": "b4d7c23d29b0376698187d8b37c3694cd1849516",
    "icon": 26009
   }
  ]
