@@ -652,7 +652,9 @@ const BODY_NAME = /body|face|hair|eyemouth|eyebrow|^mouth_|halo|_eye|_mesh$/i;
 // "Mouth_401", and a second body's own set as "Mouth2_401" (Shigure (Hot Spring)'s cut-in body, Tsukuyo's disguise).
 // Flipped shapes are "Mouth_603_Flipped", except Reisa (Magical)'s "Mouth_603_flip" (apparently a typo in the game's own files).
 const MOUTH = /^Mouth\d*_(\d+(?:_Flipped|_flip)?)$/i;
-const mouthCode = (m) => m[1].replace(/_flip(ped)?$/i, "_Flipped"); // one spelling for both
+// One spelling for both flips, and no leading zeros: Anna's, Tsumugi's and a few others' tiles are "Mouth_000" and
+// "Mouth_004" where the motions ask for 0 and 4.
+const mouthCode = (m) => m[1].replace(/_flip(ped)?$/i, "_Flipped").replace(/^0+(?=\d)/, "");
 
 function isProp(o) {
   const mats = [o.material].flat().map((m) => m?.name ?? "").join(" ");
@@ -3929,8 +3931,16 @@ function mouthTracks(p, slot) {
     }
   }
   evs.sort((x, y) => x.t - y.t);
+  // a code past a 4x4 mouth sheet (Izuna's, Hina's) wraps round it as the game's repeating texture does: Koyuki
+  // (Pajama)'s 305 is 301
+  const grid = codes.every((c) => parseInt(c, 10) % 100 < 4 && parseInt(c, 10) < 400) ? 4 : 8;
+  const wrap = (code) => {
+    const n = parseInt(code, 10), rest = code.replace(/^\d+/, "");
+    return `${(Math.floor(n / 100) % grid) * 100 + (n % 100) % grid}${rest}`;
+  };
   const times = [0], shown = [def];
-  for (const { t, code } of evs) {
+  for (const { t, code: asked } of evs) {
+    const code = p.mouths.has(asked) ? asked : wrap(asked);
     const c = p.mouths.has(code) ? code : shown[shown.length - 1]; // shape missing from this model: keep the last one
     if (t <= times[times.length - 1] + 1e-6) shown[shown.length - 1] = c;
     else { times.push(t); shown.push(c); }
