@@ -704,8 +704,54 @@ function makePuppet(gltf, entry) {
   });
   const head = bones.get("Bip001_Head");
   const feet = ["Bip001_L_Foot", "Bip001_R_Foot"].map((n) => bones.get(n)).filter(Boolean);
-  const floor = feet.length ? Math.min(...feet.map((f) => rest.get(f).wp.y)) : 0;
-  const height = head ? Math.max(0.01, rest.get(head).wp.y - floor) : 1;
+  let floor = feet.length ? Math.min(...feet.map((f) => rest.get(f).wp.y)) : 0;
+  let height = head ? Math.max(0.01, rest.get(head).wp.y - floor) : 1;
+  // A model whose file rest pose isn't standing (Reisa (Magical)'s nodes rest on her side: head 6 cm up, so
+  // "height" 0.025) takes its skin's bind pose as the reference instead, which stands like everyone's. Motion swaps
+  // scale and turn by this pose: lying, a student taking her place in a victory was thrown ~10 m away. Nodes
+  // that aren't joints (her Bip001) are placed to fit the joints under them.
+  if (head && height < 0.2) {
+    // every skin's joints (her face skin holds the right eye's bones)
+    const bind = new Map();
+    root.traverse((o) => {
+      if (!o.isSkinnedMesh) return;
+      o.skeleton.bones.forEach((b, i) => { if (!bind.has(b)) bind.set(b, o.bindMatrix.clone().multiply(o.skeleton.boneInverses[i].clone().invert())); });
+    });
+    // the bind pose is in the skin's own frame, z up (Unity's, as the exports' bone_root turns it -90 deg about x):
+    // into the model's, y up (Aru's bind head (0, -0.01, 0.66) is his rest head (0, 0.66, 0.01))
+    if (bind.has(head)) {
+      const into = root.matrixWorld.clone().multiply(new THREE.Matrix4().makeRotationX(-Math.PI / 2));
+      for (const [b, w] of bind) bind.set(b, into.clone().multiply(w));
+      const saved = [];
+      root.traverse((o) => saved.push([o, o.position.clone(), o.quaternion.clone(), o.scale.clone()]));
+      const m = new THREE.Matrix4(), want = new THREE.Matrix4(), s = new THREE.Vector3();
+      root.traverse((o) => {
+        if (o === root || !o.parent) return;
+        let w = bind.get(o);
+        if (!w) { // not a joint: from a joint child's bind pose and its local offset
+          const c = o.children.find((k) => bind.has(k));
+          if (!c) return;
+          w = bind.get(c).clone().multiply(m.compose(c.position, c.quaternion, c.scale).invert());
+        }
+        o.parent.updateWorldMatrix(true, false);
+        want.copy(o.parent.matrixWorld).invert().multiply(w).decompose(o.position, o.quaternion, s);
+        o.updateMatrixWorld(true);
+      });
+      root.updateMatrixWorld(true);
+      for (const b of rest.keys()) {
+        rest.set(b, {
+          p: b.position.clone(), q: b.quaternion.clone(), s: b.scale.clone(),
+          wp: b.getWorldPosition(new THREE.Vector3()), wq: b.getWorldQuaternion(new THREE.Quaternion()),
+          w: b.matrixWorld.clone(), pw: b.parent ? b.parent.matrixWorld.clone() : new THREE.Matrix4(),
+        });
+      }
+      for (const [o, pp, q, sc] of saved) { o.position.copy(pp); o.quaternion.copy(q); o.scale.copy(sc); }
+      root.updateMatrixWorld(true);
+      floor = feet.length ? Math.min(...feet.map((f) => rest.get(f).wp.y)) : 0;
+      height = Math.max(0.01, rest.get(head).wp.y - floor);
+    }
+  }
+
 
   const p = { entry, root, bones, rest, height, floor, mixer: new THREE.AnimationMixer(root), clips: gltf.animations,
               toonables: [], outlines: [], props: [], mouths: new Map(), haloMeshes: [], haloRoots: [], optional: [],
